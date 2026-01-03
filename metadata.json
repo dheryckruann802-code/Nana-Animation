@@ -1,0 +1,8 @@
+{
+  "name": "Nana Animation Studio",
+  "description": "A professional 2D/3D hybrid animation workspace with vector drawing, Three.js 3D scene, and timeline controls.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
